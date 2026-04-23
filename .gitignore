@@ -1,0 +1,9 @@
+*.key
+*.p12
+*.jks
+*.tar.gz
+superadmin.p12
+skytrust-admin.*
+issuingca-for-prof.key
+localhost.jks
+server.jks
